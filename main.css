@@ -4,3 +4,5 @@
 .p-kick{letter-spacing:normal!important}
 .p-sticker-k{letter-spacing:normal!important}
 .p-card-k{letter-spacing:normal!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+.p-hero h1{letter-spacing:normal!important}
